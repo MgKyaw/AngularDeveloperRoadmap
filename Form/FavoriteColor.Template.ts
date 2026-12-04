@@ -19,3 +19,11 @@
 
 //   expect(fixture.componentInstance.favoriteColorControl.value).toEqual('Red');
 // });
+
+// it('should update the value in the control', () => {
+//   component.favoriteColorControl.setValue('Blue');
+
+//   const input = fixture.nativeElement.querySelector('input');
+
+//   expect(input.value).toBe('Blue');
+// });
