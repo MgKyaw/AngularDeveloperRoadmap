@@ -39,3 +39,12 @@
 
 //   expect(component.favoriteColor()).toEqual('Red');
 // });
+
+// it('should update the favorite color on the input field', async () => {
+//   component.favoriteColor.set('Blue');
+
+//   await fixture.whenStable();
+
+//   const input = fixture.nativeElement.querySelector('input');
+//   expect(input.value).toBe('Blue');
+// });
