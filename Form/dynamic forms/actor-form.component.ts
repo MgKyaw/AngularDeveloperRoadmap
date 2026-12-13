@@ -21,3 +21,7 @@
 //   }
 
 // }
+
+// newActor() {
+//   this.model = new Actor(42, '', '');
+// }

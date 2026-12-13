@@ -1,1 +1,4 @@
 <div [hidden]="name.valid || name.pristine" class="alert alert-danger">
+    <button type="button" class="btn btn-default" (click)="newActor(); actorForm.reset()">
+  New Actor
+</button>
