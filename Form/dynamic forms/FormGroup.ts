@@ -2,3 +2,5 @@
 //   email: new FormControl(''),
 //   password: new FormControl(''),
 // });
+
+// const emailDomain = login.value.email.domain;
