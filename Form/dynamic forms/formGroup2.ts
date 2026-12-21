@@ -16,3 +16,11 @@
 //   }),
 //   password: ['', [Validators.required, Validators.minLength(8)]]
 // });
+
+// reset() {
+
+//   this.form.reset();
+
+//   console.log(this.form.value);
+
+// }
