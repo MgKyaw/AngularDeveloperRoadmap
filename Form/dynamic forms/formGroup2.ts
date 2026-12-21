@@ -10,4 +10,9 @@
 //     }),
 // });
 
-     
+// form = this.fb.group({
+//   email: this.fb.nonNullable.control("", {
+//     validators: [Validators.required, Validators.email],
+//   }),
+//   password: ['', [Validators.required, Validators.minLength(8)]]
+// });
