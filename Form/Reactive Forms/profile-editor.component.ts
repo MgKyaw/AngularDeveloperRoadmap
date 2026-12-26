@@ -19,3 +19,12 @@
 //     }),
 //   });
 // }
+
+// updateProfile() {
+//   this.profileForm.patchValue({
+//     firstName: 'Nancy',
+//     address: {
+//       street: '123 Drew Street',
+//     },
+//   });
+// }
