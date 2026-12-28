@@ -31,3 +31,36 @@
 // }
 
 // private formBuilder = inject(FormBuilder);
+
+// profileForm = this.formBuilder.group({
+//   firstName: [''],
+//   lastName: [''],
+//   address: this.formBuilder.group({
+//     street: [''],
+//     city: [''],
+//     state: [''],
+//     zip: [''],
+//   }),
+// });
+
+// profileForm = new FormGroup({
+//   firstName: new FormControl(''),
+//   lastName: new FormControl(''),
+//   address: new FormGroup({
+//     street: new FormControl(''),
+//     city: new FormControl(''),
+//     state: new FormControl(''),
+//     zip: new FormControl(''),
+//   }),
+// });
+
+// profileForm = this.formBuilder.group({
+//   firstName: [''],
+//   lastName: [''],
+//   address: this.formBuilder.group({
+//     street: [''],
+//     city: [''],
+//     state: [''],
+//     zip: [''],
+//   }),
+// });
