@@ -31,3 +31,14 @@
 // }
 
 // private formBuilder = inject(FormBuilder);
+
+// profileForm = this.formBuilder.group({
+//   firstName: [''],
+//   lastName: [''],
+//   address: this.formBuilder.group({
+//     street: [''],
+//     city: [''],
+//     state: [''],
+//     zip: [''],
+//   }),
+// });
