@@ -64,3 +64,17 @@
 //     zip: [''],
 //   }),
 // });
+
+// import {ChangeDetectorRef, Component, inject} from '@angular/core';
+// import {takeUntilDestroyed} from '@angular/core/rxjs-interop';
+
+// @Component({/* ... */})
+// export class ProfileEditor {
+//   private readonly cdr = inject(ChangeDetectorRef);
+
+//   constructor() {
+//     this.profileForm.valueChanges
+//       .pipe(takeUntilDestroyed())
+//       .subscribe(() => this.cdr.markForCheck());
+//   }
+// }
